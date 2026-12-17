@@ -1,3 +1,4 @@
+@charset "UTF-8";
 /*******************************************************************************
  * Variables used throughout the theme.
  * To adjust anything, simply edit the variables below and rebuild the theme.
@@ -1220,6 +1221,32 @@ nav[data-toggle=toc] .nav-link.active:hover {
 }
 .news .news-text a:hover {
   text-decoration: underline;
+}
+.news .news-text .news-keywords {
+  display: block;
+  margin-top: 0.1rem;
+}
+.news .news-text .news-kw {
+  font-size: 0.82rem;
+  color: var(--global-text-color-light);
+}
+.news .news-text .news-kw + .news-kw::before {
+  content: "·";
+  margin: 0 0.45em;
+}
+
+/* Contact links under the intro on the about page. */
+.about-links {
+  margin: -0.2rem 0 1.2rem;
+  font-size: 1.35rem;
+}
+.about-links a {
+  color: var(--global-text-color-light);
+  margin-right: 0.7rem;
+}
+.about-links a:hover {
+  color: var(--global-theme-color);
+  text-decoration: none;
 }
 
 /* Sponsor brand accents used in news items. */
