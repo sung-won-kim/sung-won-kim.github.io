@@ -1334,6 +1334,37 @@ nav[data-toggle="toc"] {
         text-decoration: underline;
       }
     }
+
+    .news-keywords {
+      display: block;
+      margin-top: 0.1rem;
+    }
+
+    .news-kw {
+      font-size: 0.82rem;
+      color: var(--global-text-color-light);
+
+      & + .news-kw::before {
+        content: "·";
+        margin: 0 0.45em;
+      }
+    }
+  }
+}
+
+/* Contact links under the intro on the about page. */
+.about-links {
+  margin: -0.2rem 0 1.2rem;
+  font-size: 1.35rem;
+
+  a {
+    color: var(--global-text-color-light);
+    margin-right: 0.7rem;
+
+    &:hover {
+      color: var(--global-theme-color);
+      text-decoration: none;
+    }
   }
 }
 

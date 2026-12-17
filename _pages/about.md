@@ -14,18 +14,16 @@ news: true  # includes a list of news items
 latest_posts: false  # includes a list of the newest posts
 selected_papers: false # includes a list of papers marked as "selected={true}"
 educations: false
-social: true  # includes social icons at the bottom of the page
+social: false  # includes social icons at the bottom of the page
 work : false
 teaching : false
 ---
 
-I am Sungwon Kim (pronounced *"Sung-won"*), a Ph.D. candidate in the <a href='https://gsds.kaist.ac.kr'>Graduate School of Data Science (GSDS)</a> at <a href='https://kaist.ac.kr'>KAIST</a>, where I am advised by <a href='http://dsail.kaist.ac.kr/professor/'>Prof. Chanyoung Park</a>. I hold a B.S. degree in <a href='https://ace.korea.ac.kr/eng/index.php'>Civil, Environmental and Architectural Engineering</a> from <a href='https://www.korea.ac.kr/sites/en/index.do'>Korea University</a>.
+I am Sungwon Kim (pronounced *"Sung-won"*), a Ph.D. candidate at <a href='https://kaist.ac.kr'>KAIST</a> advised by <a href='http://dsail.kaist.ac.kr/professor/'>Prof. Chanyoung Park</a>, and currently a Visiting Researcher at <a href='https://www.caltech.edu'>Caltech</a> hosted by <a href='http://tensorlab.cms.caltech.edu/users/anima/'>Prof. Anima Anandkumar</a>. I received my B.S. in engineering from <a href='https://www.korea.ac.kr/sites/en/index.do'>Korea University</a>.
 
-I am currently a Visiting Researcher at <a href='https://www.caltech.edu'>Caltech</a>, hosted by <a href='http://tensorlab.cms.caltech.edu/users/anima/'>Prof. Anima Anandkumar</a>.
+I am looking for a **Summer 2027 research internship** on neural surrogates for engineering simulation. You can reach me at <a href='mailto:swkim@kaist.ac.kr'>swkim@kaist.ac.kr</a>.
 
-I am actively engaged in research with my colleagues at the <a href='http://dsail.kaist.ac.kr'>Data Science and Artificial Intelligence Lab</a>.
-
-**I am seeking research internships for Summer 2027 on neural surrogates for engineering simulation.** Feel free to reach out at <a href='mailto:swkim@kaist.ac.kr'>swkim@kaist.ac.kr</a>.
+<div class="about-links">{% include social.html %}</div>
 
 ---
 

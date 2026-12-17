@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-A paper was accepted at <a href='https://openreview.net/forum?id=cH65nS5sOz&referrer=%5BAuthor%20Console%5D(%2Fgroup%3Fid%3DICLR.cc%2F2025%2FConference%2FAuthors%23your-submissions)'>ICLR 2025</a>, and selected for an <span style="color:#FF0000">Oral Presentation</span>.
+A paper (1st author) was accepted at <a href='https://iclr.cc'>ICLR 2025</a>, and selected for an <span style="color:#FF0000">Oral Presentation</span>. <a href='https://openreview.net/forum?id=cH65nS5sOz'>[Paper]</a><span class="news-keywords"><span class="news-kw">Privacy-Preserving AI</span><span class="news-kw">Federated Learning</span><span class="news-kw">Distribution Shift</span></span>
